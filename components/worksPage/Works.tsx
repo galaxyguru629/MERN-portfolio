@@ -12,21 +12,24 @@ import { motion, AnimatePresence } from "framer-motion";
 const worksData: WorksData[] = [
   {
     id: "1",
-    title: "Sell & Buy Trade",
+    title: "Weather Forecast for US regions",
     images: [
       {
-        url: "/images/works/vue/buy_sell_trade.jpg",
+        url: "/images/works/weather1.jpg",
       },
     ],
     workTabs: [
       {
         tab: "All",
       },
+      {
+        tab: "Favorite",
+      },
     ],
   },
   {
     id: "2",
-    title: "Ecommerce website ",
+    title: "Ecommerce website (Evershop)",
     images: [
       {
         url: "/images/works/ecommerce/ecommerce1.jpg",
@@ -35,6 +38,60 @@ const worksData: WorksData[] = [
     workTabs: [
       {
         tab: "All",
+      },
+    ],
+  },
+
+  {
+    id: "3",
+    title: "Health Care Website",
+    images: [
+      {
+        url: "/images/works/medical1.jpg",
+      },
+    ],
+    workTabs: [
+      {
+        tab: "All",
+      },
+      {
+        tab: "Recent",
+      },
+      {
+        tab: "Favorite",
+      },
+    ],
+  },
+
+  {
+    id: "4",
+    title: "Restaurant (Spice-Digtal)",
+    images: [
+      {
+        url: "/images/works/restaurant.jpg",
+      },
+    ],
+    workTabs: [
+      {
+        tab: "All",
+      },
+    ],
+  },
+
+  {
+    id: "5",
+    title: "Irish Cafe",
+    images: [
+      {
+        url: "/images/works/irishcafe1.jpg",
+      },
+    ],
+    workTabs: [
+      {
+        tab: "All",
+      },
+      {
+        tab: "Favorite",
       },
     ],
   },

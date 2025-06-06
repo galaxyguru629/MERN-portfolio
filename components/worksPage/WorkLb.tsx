@@ -17,21 +17,25 @@ interface Props {
 }
 
 const worksData: SingleWorkData[] = [
-  {
+{
     id: "1",
-    description: "This website is buy and sell traade",
-    title: "Swap Tools",
-    workUrl: "https://swap.gg",
-    githubUrl: "https",
-    clientName: "Aleek",
-    ownerName: "Ryan Smith",
-    techStack: ["Vue"],
-    userActions: ["buy tool", "sell tool"],
+    description: "This is the weather forecast website with impact design for US regions.",
+    title: "Weather Forecast for US regions",
+    workUrl: "https://weather-forecast-eta-rose.vercel.app/overview",
+    githubUrl: "https://github.com/athenaweb629/weather-forecast",
+    clientName: "Dery Deck",
+    ownerName: "Milky Kamil",
+    techStack: ["React"],
+    userActions: [],
     images: [
-      { url: "/images/works/vue/buy_sell_trade.jpg" },
-      { url: "/images/works/vue/buy_sell_trade2.jpg" },
+      {
+        url: "/images/works/weather1.jpg",
+      },
+       {
+        url: "/images/works/weather2.jpg",
+      },
     ],
-    date: new Date("2019/5/2"),
+    date: new Date("2023/11/8"),
   },
   {
     id: "2",
@@ -40,7 +44,7 @@ const worksData: SingleWorkData[] = [
     workUrl: "https://evershop.io",
     githubUrl: "https://github.com/athenaweb629/ecommerce-evershop",
     clientName: "Dery Deck",
-    ownerName: "Ryan Smith",
+    ownerName: "Milky Kamil",
     techStack: ["React"],
     userActions: [],
     images: [
@@ -54,7 +58,70 @@ const worksData: SingleWorkData[] = [
         url: "/images/works/ecommerce/ecommerce3.jpg",
       },
     ],
-    date: new Date(),
+    date: new Date("2023/11/8"),
+  },
+  {
+    id: "3",
+    description: "This is the Healthcare website to meet doctors.",
+    title: "Healthcare website",
+    workUrl: "https://hospital-website-lovat-six.vercel.app/",
+    githubUrl: "https://github.com/athenaweb629/hospital-website",
+    clientName: "Luis's hospital group",
+    ownerName: "Milky Kamil",
+    techStack: ["Angular/Typescript", "Express"],
+    userActions: [],
+    images: [
+      {
+        url: "/images/works/medical1.jpg",
+      },
+      {
+        url: "/images/works/medical2.jpg",
+      },
+      {
+        url: "/images/works/medical3.jpg",
+      },
+    ],
+    date: new Date("2024/7/2"),
+  },
+  {
+    id: "4",
+    description: "This is the Restaurant Webstie.",
+    title: "Spice-Digital",
+    workUrl: "https://spontaneous-tapioca-7747fd.netlify.app/",
+    githubUrl: "https://github.com/athenaweb629/spice-digital",
+    clientName: "Michael Chef",
+    ownerName: "Milky Kamil",
+    techStack: ["Emailjs"],
+    userActions: [],
+    images: [
+      {
+        url: "/images/works/restaurant.jpg",
+      },
+    ],
+    date: new Date("2023/2/6"),
+  },
+  {
+    id: "5",
+    description: "This is the Cafe Website for Advertisement.",
+    title: "Irish Cafe",
+    workUrl: "https://irishcafe.onrender.com/",
+    githubUrl: "https://github.com/athenaweb629/IrishCafe",
+    clientName: "Jennifer",
+    ownerName: "Milky Kamil",
+    techStack: ["Javascript", "CDN"],
+    userActions: [],
+    images: [
+      {
+        url: "/images/works/irishcafe1.jpg",
+      },
+      {
+        url: "/images/works/irishcafe2.jpg",
+      },
+      {
+        url: "/images/works/irishcafe3.jpg",
+      },
+    ],
+    date: new Date("2025/2/8"),
   },
 ];
 

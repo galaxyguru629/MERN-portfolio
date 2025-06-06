@@ -43,7 +43,7 @@ const Background = () => {
               quantity: 4,
             },
             repulse: {
-              distance: 200,
+              distance: 50,
               duration: 0.4,
             },
           },
@@ -77,7 +77,7 @@ const Background = () => {
               enable: true,
               area: 800,
             },
-            value: 20,
+            value: 200,
           },
           opacity: {
             value: 0.5,
