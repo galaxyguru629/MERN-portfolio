@@ -12,10 +12,10 @@ import { motion, AnimatePresence } from "framer-motion";
 const worksData: WorksData[] = [
   {
     id: "1",
-    title: "string",
+    title: "Sell & Buy Trade",
     images: [
       {
-        url: "/images/avocado.jpg",
+        url: "/images/works/vue/buy_sell_trade.jpg",
       },
     ],
     workTabs: [
@@ -26,10 +26,10 @@ const worksData: WorksData[] = [
   },
   {
     id: "2",
-    title: "fasfasf",
+    title: "Ecommerce website (evershop)",
     images: [
       {
-        url: "/images/avocado.jpg",
+        url: "/images/works/ecommerce/ecommerce1.jpg",
       },
     ],
     workTabs: [
