@@ -26,7 +26,7 @@ const worksData: WorksData[] = [
   },
   {
     id: "2",
-    title: "Ecommerce website (evershop)",
+    title: "Ecommerce website ",
     images: [
       {
         url: "/images/works/ecommerce/ecommerce1.jpg",
