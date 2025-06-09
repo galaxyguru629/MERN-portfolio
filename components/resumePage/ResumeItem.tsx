@@ -15,11 +15,7 @@ export default function ResumeItem({ resume, border }: Props) {
       }`}
     >
       <h2
-        className={`${
-          resume.badge.endsWith("Present")
-            ? "text-blue-500 border-blue-500"
-            : "text-gray-500 border-gray-500"
-        } border border-solid text-xl py-0.5 px-3 tracking-wide inline-block`}
+        className={`text-blue-500 border-blue-500 border border-solid text-xl py-0.5 px-3 tracking-wide inline-block`}
       >
         {resume.badge}
       </h2>
@@ -41,7 +37,7 @@ export default function ResumeItem({ resume, border }: Props) {
       <p className="text-gray-500 text-xl capitalize tracking-wider">
         {resume.subTitle}
       </p>
-      <p className="text-gray-500 text-2xl capitalize tracking-wide mt-5 leading-relaxed">
+      <p className="text-gray-500 text-xl capitalize tracking-wide mt-5 leading-relaxed">
         {resume.desc}
       </p>
     </div>

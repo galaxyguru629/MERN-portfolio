@@ -23,20 +23,23 @@ export default function AboutMe() {
     <div className="px-12 py-10">
       <article className="prose max-w-none prose-h2:mb-2.5 prose-h2:text-[1.6rem] prose-p:text-2xl prose-p:leading-[1.65]">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>
-          I am a motivated and independent
-          developer who enjoys problem-solving and has a keen interest in
-          exploring emerging technologies, including Blockchain. As a full-stack
-          developer, I have a good understanding of both front-end and back-end
-          technologies. Proficient with programming languages like HTML, CSS,
-          JavaScript, and PHP and frameworks like React, Vue, Angular, Node, and
-          Laravel Frameworks. Also, I have experience working with databases
-          such as MySQL and MongoDB, and server-side technologies such as Apache
-          and Nginx. Extensive knowledge in smart contracts, consensus
-          algorithms, and data structures and experience with creating web3
-          wallets, defi, dex apps, and NFT marketplaces. I am a problem solver
-          and enjoy working with teams to create innovative solutions. My strong
-          communication skills and attention to detail make me an asset to any
-          project.
+          I am a highly motivated and independent full-stack developer with a
+          passion for problem-solving and a strong interest in emerging
+          technologies, particularly blockchain. With a comprehensive
+          understanding of both front-end and back-end development, I excel at
+          crafting seamless and innovative digital solutions. Proficient in
+          programming languages such as HTML, CSS, JavaScript, and PHP, I have
+          hands-on experience with modern frameworks including React, Vue,
+          Angular, Node.js, and Laravel. My expertise extends to working with
+          databases like MySQL and MongoDB, as well as server technologies such
+          as Apache and Nginx. I possess in-depth knowledge of blockchain
+          concepts, including smart contracts, consensus algorithms, and data
+          structures. Additionally, I have practical experience developing Web3
+          wallets, DeFi platforms, DEX applications, and NFT marketplaces. A
+          dedicated problem solver, I thrive in collaborative environments and
+          enjoy working with teams to develop innovative and efficient
+          solutions. My strong communication skills, attention to detail, and
+          commitment to quality make me a valuable asset to any project.
         </ReactMarkdown>
       </article>
 
@@ -44,7 +47,7 @@ export default function AboutMe() {
         <MyInfo field="age" value="26" />
         <MyInfo field="residence" value="Malaysia" />
         <MyInfo field="freelance" value="Available" />
-        <MyInfo field="address" value="Malaysia Central" />
+        <MyInfo field="address" value="Kuala Lumpur, Malaysia" />
       </ul>
     </div>
   );

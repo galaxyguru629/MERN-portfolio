@@ -10,30 +10,52 @@ import { useMemo } from "react";
 const data: ExperienceData[] = [
   {
     id: "1",
-    badge: "2022 - Present",
+    badge: "2024 - Present",
     experience: true,
-    subTitle: "Upwork Inc.",
+    subTitle: "EXZO Network (Remote)",
     logo: {
       url: "/images/upwork.png",
     },
-    title: "Web developer",
-    desc: "Built advanced web applications with JS framework for various clients",
+    title: "Senior Full Stack & Blockchain developer",
+    desc: "Used React-Native/Expo to build mobile app (Android & iPhone).\
+    Managed the team of 3 people working on front-end part.",
   },
   {
     id: "2",
+    badge: "2021 - 2023",
+    experience: true,
+    subTitle: "ANSR (Remote)",
+    logo: {
+      url: "/images/upwork.png",
+    },
+    title: "Senior React Frontend Developer",
+    desc: "Developed user friendly and mobile responsive web applications with React.js, Firebase, Gatsby, and Storybook.",
+  },
+  {
+    id: "3",
+    badge: "2019 - 2020",
+    experience: true,
+    subTitle: "VReal Soft (Remote)",
+    logo: {
+      url: "/images/upwork.png",
+    },
+    title: "Junior React Frontend Developer",
+    desc: "Designed a web app for both the company user and customer user with different Login and Sign-up authorization using firebase authentication.",
+  },
+  {
+    id: "4",
     badge: "2022 - Present",
     experience: false,
     subTitle: "Malaysia",
     logo: {
       url: "/images/upwork.png",
     },
-    title: "Master Degree",
-    desc: "National College of Malaysia, majored in Computer Science",
+    title: "Bachelor of Degree",
+    desc: "Monash University, Malaysia Campus, majored in Computer Science",
   },
 ];
 
 export default function MyResume() {
-
   const filteredData = useMemo<
     [ExperienceData[], ExperienceData[]] | undefined
   >(() => {

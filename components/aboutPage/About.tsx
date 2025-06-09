@@ -2,7 +2,6 @@ import AboutMe from "./AboutMe";
 import BrandLogos from "./BrandLogos";
 import Facts from "./Facts"
 import MyServices from "./MyServices";
-import Testimonials from "./Testimonials";
 import Title from "../Title";
 
 export default function About() {

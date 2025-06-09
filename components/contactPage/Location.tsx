@@ -12,7 +12,7 @@ export default function Location() {
         className="w-full h-96"
       ></iframe>
       <ul className="grid grid-cols-1 mt-10 location sm:grid-cols-2 gap-y-2">
-        <MyInfo field="address" value="Malaysia, Malaysia" />
+        <MyInfo field="address" value="Kuala Lumpur, Malaysia" />
         <MyInfo field="email" value="athenaweb629@gmail.com" />
         <MyInfo field="phone" value="+380 50 107 43 18" />
         <MyInfo field="freelance" value="Available" />
