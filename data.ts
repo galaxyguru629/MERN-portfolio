@@ -80,7 +80,7 @@ export const menus: MenuData[] = [
 export const socialMedia: SocialMedia[] = [
   {
     id: 2,
-    Icon: FaTelegram,
+    Icon: AiOutlineGithub,
     label: "GitHub",
     logoColor: "#171515",
     mediaUrl: "https://www.github.com/athenaweb629",
@@ -88,7 +88,7 @@ export const socialMedia: SocialMedia[] = [
   },
   {
     id: 3,
-    Icon: AiOutlineGithub,
+    Icon: FaTelegram,
     label: "Telegram",
     logoColor: "#171515",
     mediaUrl: "https://t.me/ship_ready",
