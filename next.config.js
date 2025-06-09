@@ -5,6 +5,7 @@ const nextConfig = {
   images: {
     domains: ["media.graphassets.com", "res.cloudinary.com"],
   },
+  devIndicators: false
 }
 
 module.exports = nextConfig

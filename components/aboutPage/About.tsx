@@ -14,8 +14,6 @@ export default function About() {
       <MyServices />
       <Title name="clients" />
       <BrandLogos />
-      <Title name="testimonials" />
-      <Testimonials />
       <Title name="fun facts" />
       <Facts />
     </section>

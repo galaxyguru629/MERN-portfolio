@@ -16,7 +16,6 @@ export default function Testimonial({ testimonial }: Props) {
         alt="quote user"
         width={90}
         height={90}
-        objectFit="cover"
         className="rounded-full"
       />
       <h2 className="capitalize text-2xl font-semibold text-gray-300 mt-3 mb-1.5">

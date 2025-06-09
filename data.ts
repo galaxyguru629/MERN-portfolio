@@ -18,7 +18,7 @@ import {
 import About from "./components/aboutPage/About"
 // import Blogs from "./components/blogsPage/Blogs"
 // import DevBlogs from "./components/blogsPage/DevBlogs"
-// import Contact from "./components/contactPage/Contact"
+import Contact from "./components/contactPage/Contact"
 // import GuestBook from "./components/guestbookPage/GuestBook"
 import Resume from "./components/resumePage/Resume"
 // import Stats from "./components/statistics/Stats"
@@ -63,12 +63,12 @@ export const menus: MenuData[] = [
   //   Icon: MdDashboard,
   //   Component: Stats,
   // },
-  // {
-  //   id: 6,
-  //   label: "contact",
-  //   Icon: FiSend,
-  //   Component: Contact,
-  // },
+  {
+    id: 6,
+    label: "contact",
+    Icon: FiSend,
+    Component: Contact,
+  },
   // {
   //   id: 7,
   //   label: "guest book",
@@ -91,7 +91,7 @@ export const socialMedia: SocialMedia[] = [
     Icon: AiOutlineGithub,
     label: "Telegram",
     logoColor: "#171515",
-    mediaUrl: "https://www.github.com/athenaweb629",
+    mediaUrl: "https://t.me/ship_ready",
     info: "Discuss in Telegram",
   },
   {
@@ -107,7 +107,7 @@ export const socialMedia: SocialMedia[] = [
     Icon: FaDiscord,
     label: "Discord",
     logoColor: "#5865f2",
-    mediaUrl: "https://www.discord.com",
+    mediaUrl: "https://discord.gg/tunTUFfh3v",
     info: "Let's chat on Discord. My username - galaxyguru2023",
   },
 ]

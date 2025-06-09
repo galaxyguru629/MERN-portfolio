@@ -123,14 +123,26 @@ export async function getStaticProps() {
 
   const _data: ProfileData = {
     id: "galaxy",
-    name: "Max",
+    name: "Milky Kamil",
     cv: "asdgaga gasdga",
     ownersPhoto: {
       url: "/images/profile-pic.png",
     },
     bgImages: [
       {
-        url: "/images/8bolXustShXHa6QkSIYt.webp",
+        url: "/images/pro-bg1.jpg",
+      },
+      {
+        url: "/images/pro-bg2.jpg",
+      },
+      {
+        url: "/images/pro-bg3.jpg",
+      },
+      {
+        url: "/images/pro-bg4.jpeg",
+      },
+      {
+        url: "/images/pro-bg5.jpg",
       },
       // {
       //   url: "https://media.graphassets.com/qevLUPrRMiKULutsoiv6",

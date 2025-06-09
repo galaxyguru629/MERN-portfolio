@@ -1,5 +1,5 @@
 import { Swiper, SwiperSlide } from "swiper/react"
-import { Autoplay, EffectFade } from "swiper"
+import { Autoplay, EffectFade} from "swiper"
 import "swiper/css"
 import Image from "next/image"
 import "swiper/css/effect-fade"
@@ -25,9 +25,8 @@ export default function Slide({ images }: Props) {
               <Image
                 src={img.url}
                 alt="tour"
-                layout="fill"
-                objectFit="cover"
                 priority
+                fill
               />
             </div>
           </SwiperSlide>

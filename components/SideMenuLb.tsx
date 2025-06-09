@@ -48,7 +48,6 @@ export default function SideMenuLb({ sideMenu, showMenu, profile }: Props) {
             <Image
               src={profile.ownersPhoto.url}
               alt="userPic"
-              objectFit="cover"
               width="125"
               height="125"
               className="rounded-full"

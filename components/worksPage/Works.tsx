@@ -131,7 +131,7 @@ export default function Works() {
         scrollableTarget="scrollableDiv"
       >
         <motion.ul
-          layout="position"
+          // layout="position"
           className="grid grid-cols-1 sm:grid-cols-2 relative vCustomLine before:hidden sm:before:block before:left-1/2 before:-translate-x-1/2 pt-12"
         >
           <AnimatePresence>

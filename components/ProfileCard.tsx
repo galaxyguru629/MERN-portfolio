@@ -21,8 +21,7 @@ export default function ProfileCard({ profileData }: Props) {
           <Image
             src={profileData.ownersPhoto.url}
             alt="userPic"
-            layout="fill"
-            // objectFit="cover"
+            fill
             className="w-full h-full block p-0 z-20 relative object-cover rounded-full border-4 border-[#1c1b1b] border-solid"
           />
         </div>

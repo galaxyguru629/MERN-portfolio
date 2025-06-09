@@ -157,8 +157,7 @@ export default function WorkLb({ workId, reactiveVar }: Props) {
               <Image
                 src={workModalData.images[0].url}
                 alt="project description"
-                layout="fill"
-                objectFit="cover"
+                fill
               />
             </div>
             <section className="py-14 px-14">
@@ -248,8 +247,7 @@ export default function WorkLb({ workId, reactiveVar }: Props) {
                   <Image
                     src={img.url}
                     alt="project description"
-                    layout="fill"
-                    objectFit="cover"
+                    fill
                   />
                 </div>
               ))}

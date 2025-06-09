@@ -18,8 +18,7 @@ export default function Blog({ blog }: Props) {
           <Image
             src={blog.cover_image || "/images/Frame 44.png"}
             alt="blog"
-            objectFit="cover"
-            layout="fill"
+            fill
             className="group-hover:scale-105 transition-all duration-500"
           />
         </a>

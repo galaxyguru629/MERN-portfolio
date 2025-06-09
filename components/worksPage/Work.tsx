@@ -15,7 +15,8 @@ export default function Work({ title, imageUrl, projectId }: Props) {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      layout="position"
+      // layout="position"
+      
       onClick={() => currentWork(projectId)}
       className={`pb-12 px-12`}
     >
@@ -25,8 +26,7 @@ export default function Work({ title, imageUrl, projectId }: Props) {
           <Image
             src={imageUrl}
             alt="project"
-            objectFit="cover"
-            layout="fill"
+            fill
             className="group-hover:scale-105 transition-all duration-500"
           />
         </div>
